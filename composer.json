@@ -1,0 +1,14 @@
+{
+  "$schema": "https://getcomposer.org/schema.json",
+  "name": "nerg4l/test",
+  "type": "project",
+  "description": "Error reproduction.",
+  "keywords": [],
+  "license": "MIT",
+  "require": {
+    "php": "^8.2",
+    "ext-openswoole": "*"
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}
